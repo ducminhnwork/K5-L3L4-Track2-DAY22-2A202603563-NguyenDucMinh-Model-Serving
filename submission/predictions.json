@@ -1,0 +1,12 @@
+{
+ "written": "2026-12-08T15:47:43",
+ "b_slower_x": 30,
+ "reuse_rescues_b": false,
+ "best_np": 2,
+ "q4_passes_gate": true,
+ "source": "notebook-default",
+ "slo": {
+  "ttft_p95_s": 2.0,
+  "itl_s": 0.1
+ }
+}

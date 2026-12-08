@@ -1,0 +1,290 @@
+{
+ "created": "2026-12-08T16:34:20+0000",
+ "engine": "llama.cpp version: 1.1.1-dev (build 1, commit 1579b02) built with GNU 13.3.0 for Linux x86_64",
+ "machine": {
+  "os": "Linux 6.18.55+",
+  "arch": "x86_64",
+  "python": "3.13.16",
+  "chip": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "ram_gb": 31,
+  "gpu": "Tesla T4, 15360 MiB"
+ },
+ "model": "Qwen3-0.6B-Q4_K_M.gguf",
+ "slo": {
+  "ttft_p95_s": 2.0,
+  "itl_s": 0.1
+ },
+ "load": {
+  "kind": "open-loop poisson",
+  "burstiness": 1.0,
+  "n_per_rate": 12,
+  "n_predict": 32,
+  "ignore_eos": true,
+  "prefix": "shared",
+  "seed": 22
+ },
+ "rates": [
+  0.066,
+  0.099,
+  0.133,
+  0.166,
+  0.199,
+  0.265,
+  0.331,
+  0.398
+ ],
+ "curves": [
+  {
+   "np": 1,
+   "ctx": 4096,
+   "argv": [
+    "llama-server",
+    "-m",
+    "models/Qwen3-0.6B-Q4_K_M.gguf",
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.066,
+     "n": 12,
+     "n_ok": 12,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 192.524,
+     "ttft_p50_s": 7.989839783000207,
+     "ttft_p95_s": 16.75230752899961,
+     "ttft_max_s": 16.75230752899961,
+     "itl_p50_s": 0.14325358570966917,
+     "itl_p95_s": 0.1545228821724181,
+     "throughput_tok_s": 1.9737800508646484,
+     "achieved_rps": 0.06232989634309416,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.066,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 3.097988534000251,
+       "e2e_s": 7.498447912000302,
+       "prompt_n": 41,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.90334572599977,
+       "e2e_s": 13.385389419999683,
+       "prompt_n": 40,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 16.75230752899961,
+       "e2e_s": 21.267893018999985,
+       "prompt_n": 50,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.010007699000198,
+       "e2e_s": 7.413919415000237,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.736399407000135,
+       "e2e_s": 13.185090764000051,
+       "prompt_n": 47,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.133246470999893,
+       "e2e_s": 19.595681934999902,
+       "prompt_n": 43,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 12.147590007999952,
+       "e2e_s": 16.553653581000162,
+       "prompt_n": 45,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.273933592000049,
+       "e2e_s": 19.70037520699998,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 2.933979535999697,
+       "e2e_s": 7.359890218999681,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 7.989839783000207,
+       "e2e_s": 12.45287807900013,
+       "prompt_n": 45,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 2.881881087000238,
+       "e2e_s": 7.359496977000163,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 6.26131967900028,
+       "e2e_s": 10.70280112499995,
+       "prompt_n": 39,
+       "cache_n": 2990
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  },
+  {
+   "np": 2,
+   "ctx": 8192,
+   "argv": [
+    "llama-server",
+    "-m",
+    "models/Qwen3-0.6B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.066,
+     "n": 12,
+     "n_ok": 12,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 192.824,
+     "ttft_p50_s": 3.817985463000241,
+     "ttft_p95_s": 16.631851188999917,
+     "ttft_max_s": 16.631851188999917,
+     "itl_p50_s": 0.3757411361612838,
+     "itl_p95_s": 0.39072196712903595,
+     "throughput_tok_s": 1.9914526868623694,
+     "achieved_rps": 0.062232896464449045,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.066,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 2.9319961129999683,
+       "e2e_s": 14.771519571999761,
+       "prompt_n": 41,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 4.789980835999813,
+       "e2e_s": 16.876066488000106,
+       "prompt_n": 46,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 16.631851188999917,
+       "e2e_s": 20.968483790999926,
+       "prompt_n": 50,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.1737962050001443,
+       "e2e_s": 15.287049792000289,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 4.6878292400001556,
+       "e2e_s": 16.461534351999944,
+       "prompt_n": 49,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.149713965000046,
+       "e2e_s": 27.210314430999915,
+       "prompt_n": 43,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 7.898944452000251,
+       "e2e_s": 19.547767896000096,
+       "prompt_n": 47,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.213938004000283,
+       "e2e_s": 19.552110743999947,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.039695212999959,
+       "e2e_s": 15.02981259499984,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.817985463000241,
+       "e2e_s": 12.48120493100032,
+       "prompt_n": 47,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.1773807079998733,
+       "e2e_s": 13.922375362999901,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.1589697340000384,
+       "e2e_s": 11.002448932999869,
+       "prompt_n": 39,
+       "cache_n": 2990
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  }
+ ]
+}
